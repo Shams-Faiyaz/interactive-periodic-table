@@ -2,3 +2,5 @@ PERF-REPORT.md
 STATUS.md
 WATCHDOG-LOG.md
 .claude/
+.vercel
+.env*
